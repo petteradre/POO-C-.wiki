@@ -6,3 +6,6 @@
    * Encapsulación de datos
    * Herencia
    * Polimorfismo
+### Abstracción
+El objetivo de la programación orientada a objetos no es reproducir todos los aspectos posibles del mundo real en un concepto dado. como ejemplo se toma una clase persona dependiendo del uso que se le de a dicha clase, se trabajara en un contexto de la aplicación especifica. Solo se modelaran los elementos que sean necesarios para esa aplicación. algunas
+características que no sean necesarias deberán ser omitidas.
