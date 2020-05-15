@@ -38,8 +38,8 @@ Los miembros protected internal: son visibles para todo el código incluido en e
 
 C# permite especificar un miembro de clase sin especificar ninguna palabra de clase de ámbito. Si se declara una clase de ámbito sin especificar ninguna palabra clave de ámbito se le asigna por defecto la accesibilidad privada.
 
-###Herencia
+### Herencia
 La herencia en programación orientada a objetos es la acción de una clase hija de poder heredar los métodos de una clase padre.
 
-###Polimorfismo
+### Polimorfismo
 El Polimorfismo es la capacidad que tiene un lenguaje orientado a objetos de llamar correctamente al método anulado en una función de que clase lo este llamando. Esto suele producirse cuando se almacena una colección de objetos derivados.
